@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Drone_DefenseDrone -->
+    <Drone_DefenseDrone.label>Автоматический оборонительный дрон</Drone_DefenseDrone.label>
+    <Drone_DefenseDrone.description>Тяжёлый автоматический охранный дрон. Он постоянно патрулирует территорию в поисках нарушителей. Когда нарушитель найден, он безжалостно атакует из тяжёлого пулемёта. Его долговечная батарея может работать веками.</Drone_DefenseDrone.description>
+    
+    <!-- Drone_TurretDrone -->
+    <Drone_TurretDrone.label>Автоматический боевой дрон</Drone_TurretDrone.label>
+    <Drone_TurretDrone.description>Автоматический охранный дрон. После развёртывания он постоянно патрулирует территорию в поисках нарушителей. Когда нарушитель найден, он безжалостно атакует из лёгкого пулемёта. Оснащён увеличенной батареей.</Drone_TurretDrone.description>
+    
+    <!-- Comp properties -->
+    <Drone_TurretDrone.Batterypower>Батарея</Drone_TurretDrone.Batterypower>
+    <Drone_TurretDrone.Droneshavelimitedbatterylife.Whenthebatteryrunsdry,thedronedies.>Дроны имеют ограниченный срок службы батареи. Когда батарея разряжается, дрон умирает.</Drone_TurretDrone.Droneshavelimitedbatterylife.Whenthebatteryrunsdry,thedronedies.>
+</LanguageData>

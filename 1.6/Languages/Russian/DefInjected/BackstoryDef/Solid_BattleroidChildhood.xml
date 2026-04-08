@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- BattleroidShipChild46 -->
+    <BattleroidShipChild46.title>Корабельный ребёнок</BattleroidShipChild46.title>
+    <BattleroidShipChild46.titleShort>Корабельный ребёнок</BattleroidShipChild46.titleShort>
+    <BattleroidShipChild46.description>Семья [PAWN_nameDef] была космическими торговцами. Однажды криптосонная капсула [PAWN_nameDef] вышла из строя во время перелёта. [PAWN_pronoun] пришлось провести годы в бодрствовании на корабле, пока остальные спали.
+
+[PAWN_pronoun] заполнял [PAWN_possessive] дни, создавая красивые устройства из корабельных грузов — но [PAWN_pronoun] не освоил многих базовых навыков жизни на планете.</BattleroidShipChild46.description>
+
+    <!-- BattleroidVoyagerChild94 -->
+    <BattleroidVoyagerChild94.title>Ребёнок-путешественник</BattleroidVoyagerChild94.title>
+    <BattleroidVoyagerChild94.titleShort>Путешественник</BattleroidVoyagerChild94.titleShort>
+    <BattleroidVoyagerChild94.description>[PAWN_nameDef] вырос на научно-исследовательском звездолёте и провёл большую часть [PAWN_possessive] детства, путешествуя сквозь пустоту.
+
+При приближении к загадочному планетоиду корабль получил серьёзные повреждения. Следующее воспоминание [PAWN_possessive] — это корабль, покидающий орбиту, полностью отремонтированный. Вскоре [PAWN_pronoun] обрёл неестественный дар к технологическим исследованиям.</BattleroidVoyagerChild94.description>
+
+    <!-- BattleroidStationWhelp94 -->
+    <BattleroidStationWhelp94.title>Станционный щенок</BattleroidStationWhelp94.title>
+    <BattleroidStationWhelp94.titleShort>Щенок</BattleroidStationWhelp94.titleShort>
+    <BattleroidStationWhelp94.description>[PAWN_nameDef] провёл [PAWN_possessive] детство как безгрошовый сирота, живущий на космической станции. [PAWN_pronoun] умудрялся сводить концы с концами, выполняя грязную работу и воруя. [PAWN_pronoun] стал настолько жестоким из-за плохого обращения со стороны [PAWN_possessive] «высших», что [PAWN_pronoun] был изгнан со станции, только чтобы быть подобранным космическими пиратами.</BattleroidStationWhelp94.description>
+
+    <!-- BattleroidCorpStudent95 -->
+    <BattleroidCorpStudent95.title>Корпоративный студент</BattleroidCorpStudent95.title>
+    <BattleroidCorpStudent95.titleShort>Студент</BattleroidCorpStudent95.titleShort>
+    <BattleroidCorpStudent95.description>Де Дион был рождён, чтобы стать исполнительным директором крупной космической торговой корпорации, которой принадлежала [PAWN_possessive] родная планета. Семья [PAWN_possessive] работала на эту корпорацию уже семь поколений.
+
+В возрасте шести лет [PAWN_pronoun] начал учиться в корпоративной академии, где стал преданным последователем и безжалостным руководителем.</BattleroidCorpStudent95.description>
+
+    <!-- BattleroidAmateurEngineer3 -->
+    <BattleroidAmateurEngineer3.title>Инженер-любитель</BattleroidAmateurEngineer3.title>
+    <BattleroidAmateurEngineer3.titleShort>Инженер</BattleroidAmateurEngineer3.titleShort>
+    <BattleroidAmateurEngineer3.description>[PAWN_nameDef] вырос в семье с военным и инженерным прошлым. [PAWN_pronoun] хотел вступить в армию, но [PAWN_possessive] отцу не понравилась эта идея, поэтому [PAWN_possessive] интерес переключился на великие летательные аппараты и инженерные сооружения. [PAWN_pronoun] тайно надеялся, что это однажды приведёт [PAWN_objective] к жизни, полной галактических исследований.</BattleroidAmateurEngineer3.description>
+
+    <!-- BattleroidDisasterSurvivor65 -->
+    <BattleroidDisasterSurvivor65.title>Выживший в катастрофе</BattleroidDisasterSurvivor65.title>
+    <BattleroidDisasterSurvivor65.titleShort>Выживший</BattleroidDisasterSurvivor65.titleShort>
+    <BattleroidDisasterSurvivor65.description>[PAWN_nameDef] был вырван с корнем, когда мародёры атаковали [PAWN_possessive] семейную ферму, уничтожая технику и убивая как работников, так и животных.
+
+После гибели всего, что [PAWN_pronoun] знал, [PAWN_pronoun] остался среди руин, чтобы выживать самостоятельно.</BattleroidDisasterSurvivor65.description>
+
+    <!-- BattleroidBoySoldier14 -->
+    <BattleroidBoySoldier14.title>Солдат-мальчик</BattleroidBoySoldier14.title>
+    <BattleroidBoySoldier14.titleShort>Солдат</BattleroidBoySoldier14.titleShort>
+    <BattleroidBoySoldier14.description>Война может никогда не измениться — но состав действующих лиц меняется.
+
+Рождённый на жестоком урбанизированном мире, [PAWN_nameDef] с раннего возраста обучался воевать в чужих войнах и стал довольно хорош в этом.</BattleroidBoySoldier14.description>
+
+    <!-- BattleroidApocalypseChild23 -->
+    <BattleroidApocalypseChild23.title>Дитя апокалипсиса</BattleroidApocalypseChild23.title>
+    <BattleroidApocalypseChild23.titleShort>Апокалипсис</BattleroidApocalypseChild23.titleShort>
+    <BattleroidApocalypseChild23.description>[PAWN_nameDef] провёл [PAWN_possessive] детство в постапокалиптическом мире. [PAWN_pronoun] боролся за выживание с раннего возраста на планете, где не существовало доверия.
+
+[PAWN_pronoun] говорил всем, что у [PAWN_objective] нет удачи.</BattleroidApocalypseChild23.description>
+
+    <!-- BattleroidOrphanOfWar60 -->
+    <BattleroidOrphanOfWar60.title>Сирота войны</BattleroidOrphanOfWar60.title>
+    <BattleroidOrphanOfWar60.titleShort>Сирота</BattleroidOrphanOfWar60.titleShort>
+    <BattleroidOrphanOfWar60.description>[PAWN_nameDef] потерял [PAWN_possessive] семью и дом в раннем возрасте. [PAWN_possessive] жизнь стала эмоционально пустой, но болезненные воспоминания заставили [PAWN_objective] выживать.
+
+[PAWN_pronoun] перепробовал несколько работ, но так и не получил большего, чем базовое образование.</BattleroidOrphanOfWar60.description>
+</LanguageData>

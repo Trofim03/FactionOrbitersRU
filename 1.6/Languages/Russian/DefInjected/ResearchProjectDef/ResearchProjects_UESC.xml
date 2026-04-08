@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- TurretDrones -->
+    <TurretDrones.label>Турельный дрон</TurretDrones.label>
+    <TurretDrones.description>Позволяет создавать носимые ранцы, выпускающие турельных дронов. Эти турельные дроны преследуют врагов и стреляют по ним, когда те находятся в пределах досягаемости.</TurretDrones.description>
+    
+    <!-- FrontalCortexAugment -->
+    <FrontalCortexAugment.label>Усиление коры мозга</FrontalCortexAugment.label>
+    <FrontalCortexAugment.description>Позволяет создавать высокотехнологичные лобные импланты, изменяющие умственные способности носителя. Требуется опытный врач для установки.</FrontalCortexAugment.description>
+    
+    <!-- SkeletonEnhancement -->
+    <SkeletonEnhancement.label>Укрепление скелета</SkeletonEnhancement.label>
+    <SkeletonEnhancement.description>Позволяет создавать высокотехнологичные скелетные пластины, повышающие выносливость носителя. Требуется опытный врач для установки.</SkeletonEnhancement.description>
+</LanguageData>

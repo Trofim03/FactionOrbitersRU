@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Apparel_PackTurretDrone -->
+    <Apparel_PackTurretDrone.label>Рюкзак с турельным дроном</Apparel_PackTurretDrone.label>
+    <Apparel_PackTurretDrone.description>Носимый рюкзак, выпускающий турельных дронов. Эти турельные дроны преследуют врагов и стреляют по ним, когда те находятся в пределах досягаемости.</Apparel_PackTurretDrone.description>
+    
+    <!-- Grenade_CombatDronePack -->
+    <Grenade_CombatDronePack.label>Капсула с турельным дроном</Grenade_CombatDronePack.label>
+    
+    <!-- Verb label -->
+    <Apparel_PackTurretDrone.verbs.0.label>Развернуть турельного дрона</Apparel_PackTurretDrone.verbs.0.label>
+</LanguageData>

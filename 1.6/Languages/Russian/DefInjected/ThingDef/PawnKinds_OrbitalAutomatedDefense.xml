@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Gun_AutoWeapon -->
+    <Gun_AutoWeapon.label>Автоматическая оборонительная турель</Gun_AutoWeapon.label>
+    <Gun_AutoWeapon.description>Компактное короткоствольное ружьё, предназначенное для установки на дрон-охранник.</Gun_AutoWeapon.description>
+    
+    <!-- Gun_MiniAutoWeapon -->
+    <Gun_MiniAutoWeapon.label>Малогабаритная автоматическая оборонительная турель</Gun_MiniAutoWeapon.label>
+    <Gun_MiniAutoWeapon.description>Компактное короткоствольное ружьё, предназначенное для установки на дрон-охранник.</Gun_MiniAutoWeapon.description>
+</LanguageData>

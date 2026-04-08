@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- ResurrectedBattleroid1 -->
+    <ResurrectedBattleroid1.title>Воскрешённый боевой андроид</ResurrectedBattleroid1.title>
+    <ResurrectedBattleroid1.titleShort>Боевой андроид</ResurrectedBattleroid1.titleShort>
+    <ResurrectedBattleroid1.description>Война между Независимым Правительством Астероидов Икара и его соседом, Республикой Фермопилы, велась на астероиде Онисис. Этот конфликт быстро стал полигоном для испытания нового оружия. [PAWN_nameDef] был одним из солдат, участвовавших в ней. После того как [PAWN_pronoun] погиб, как и многие из [PAWN_possessive] собратьев, [PAWN_pronoun] был переработан на импровизированных заводах по производству боевых андроидов. И из-за этого война была недолгой.</ResurrectedBattleroid1.description>
+
+    <!-- ResurrectedBattleroid2 -->
+    <ResurrectedBattleroid2.title>Воскрешённый боевой андроид</ResurrectedBattleroid2.title>
+    <ResurrectedBattleroid2.titleShort>Боевой андроид</ResurrectedBattleroid2.titleShort>
+    <ResurrectedBattleroid2.description>[PAWN_nameDef] когда-то был одним из лучших морпехов в [PAWN_possessive] подразделении во время Войны Фермопил. [PAWN_pronoun] успешно провёл [PAWN_possessive] отряд при штурме одной из повстанческих станций, но [PAWN_pronoun] и [PAWN_possessive] отряд в конечном итоге были уничтожены силами обороны станции. Затем повстанцы переработали тела [PAWN_nameDef] и [PAWN_possessive] отряда в боевых андроидов и отправили их туда, откуда они пришли.</ResurrectedBattleroid2.description>
+
+    <!-- ResurrectedBattleroid3 -->
+    <ResurrectedBattleroid3.title>Воскрешённый боевой андроид</ResurrectedBattleroid3.title>
+    <ResurrectedBattleroid3.titleShort>Боевой андроид</ResurrectedBattleroid3.titleShort>
+    <ResurrectedBattleroid3.description>Во время Восстания Икала [PAWN_nameDef] сражался на многочисленных астероидах, совершая множество актов великой доблести. Во время кампании [PAWN_pronoun] был убит в бою. Впоследствии [PAWN_nameDef] был переработан на импровизированных заводах по производству боевых андроидов. После окончания войны [PAWN_pronoun] был назначен на орбитальную станцию телохранителем президента станции.</ResurrectedBattleroid3.description>
+
+    <!-- ResurrectedBattleroid4 -->
+    <ResurrectedBattleroid4.title>Воскрешённый боевой андроид</ResurrectedBattleroid4.title>
+    <ResurrectedBattleroid4.titleShort>Боевой андроид</ResurrectedBattleroid4.titleShort>
+    <ResurrectedBattleroid4.description>[PAWN_nameDef] когда-то был членом отряда специального назначения армии, отправленного на миссию на полуостров Юкатан. Отряд [PAWN_possessive] был развёрнут, чтобы предотвратить катастрофу под пирамидой. Хотя многие члены [PAWN_possessive] отряда были уничтожены, [PAWN_nameDef] удалось выполнить миссию и остановить неизвестный ужас, таившийся под пирамидой. [PAWN_pronoun] выжил, чтобы рассказать эту историю. После [PAWN_possessive] смерти тело [PAWN_nameDef] было сохранено в криогенной капсуле для исследований, и вскоре [PAWN_pronoun] был воскрешён и перестроен в боевого андроида.</ResurrectedBattleroid4.description>
+
+</LanguageData>

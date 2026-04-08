@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <DroneHover.label>Дрон-хловер</DroneHover.label>
+    
+    <!-- Custom labels for body parts -->
+    <DroneHover.frontleftthruster>передний левый двигатель</DroneHover.frontleftthruster>
+    <DroneHover.backleftthruster>задний левый двигатель</DroneHover.backleftthruster>
+    <DroneHover.frontrightthruster>передний правый двигатель</DroneHover.frontrightthruster>
+    <DroneHover.backrightthruster>задний правый двигатель</DroneHover.backrightthruster>
+</LanguageData>

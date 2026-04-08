@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Faction - Orbiters RU</name>
+	<author>DrLiveseyyy</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<packageId>DrLiveseyyy.FactionOrbitersRU</packageId>	
+	<description>
+	Перевод для Faction - Orbiters
+	
+	Оригинальный мод - https://steamcommunity.com/sharedfiles/filedetails/?id=3698816189
+	
+	Мод добавляет фракцию, которая использует арсенал "Орбитальная безопасность". Создан по мотивам оригинальной трилогии Marathon.
+	</description>
+	<loadAfter>
+		<li>ludeon.rimworld</li>
+		<li>ICC.AOV.OSEC</li>
+		<li>ICC.FOV.ORBITER</li>
+	</loadAfter>
+</ModMetaData>

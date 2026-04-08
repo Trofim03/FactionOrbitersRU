@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <Mech_Spht.label>Механоид С'пхт</Mech_Spht.label>
+    <Mech_Spht.description>Быстрый человекоподобный боевой механоид. Создан для ближнего боя, оснащён плазменным шестом с возможностью метать плазменные заряды во врагов на расстоянии.</Mech_Spht.description>
+    
+    <!-- Tools -->
+    <Mech_Spht.tools.0.label>Левый придаток</Mech_Spht.tools.0.label>
+    <Mech_Spht.tools.1.label>Верхний правый придаток</Mech_Spht.tools.1.label>
+    <Mech_Spht.tools.2.label>Нижний правый придаток</Mech_Spht.tools.2.label>
+    <Mech_Spht.tools.3.label>Голова</Mech_Spht.tools.3.label>
+
+    <Gun_SphtBlaster.label>Вихревой метатель</Gun_SphtBlaster.label>
+    <Gun_SphtBlaster.description>Плазменный пистолет класса «Зевс». Стреляет мощным направленным энергетическим зарядом с долгим временем зарядки и способен вызывать короткое замыкание в механизмах.</Gun_SphtBlaster.description>
+    
+    <Gun_SphtBlaster.tools.0.label>Ствол</Gun_SphtBlaster.tools.0.label>
+
+    <Bullet_SphtPlasmaCaster.label>Заряд метателя</Bullet_SphtPlasmaCaster.label>
+</LanguageData>

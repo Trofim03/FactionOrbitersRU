@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- PlasmaThrower -->
+    <PlasmaThrower.label>Метатель плазмы</PlasmaThrower.label>
+    <PlasmaThrower.description>Метает плазменный заряд в цель.</PlasmaThrower.description>
+    
+    <!-- TrooperJumpPack -->
+    <TrooperJumpPack.label>Прыжковый ускоритель</TrooperJumpPack.label>
+    <TrooperJumpPack.description>Прыжок в указанное место с помощью прыжкового ранца.</TrooperJumpPack.description>
+    
+    <!-- TrooperTorpedo_Launcher -->
+    <TrooperTorpedo_Launcher.label>Торпедная установка</TrooperTorpedo_Launcher.label>
+    <TrooperTorpedo_Launcher.description>Выпускает торпеду, которая взрывается плазмой при попадании.</TrooperTorpedo_Launcher.description>
+    
+    <!-- ShoulderPlasmaCaster -->
+    <ShoulderPlasmaCaster.label>Плазменный метатель</ShoulderPlasmaCaster.label>
+    <ShoulderPlasmaCaster.description>Запускает плазму в цель.</ShoulderPlasmaCaster.description>
+    
+    <!-- TorpedoLauncher -->
+    <TorpedoLauncher.label>Варпедная установка</TorpedoLauncher.label>
+    <TorpedoLauncher.description>Запускает варпеду в цель.</TorpedoLauncher.description>
+</LanguageData>

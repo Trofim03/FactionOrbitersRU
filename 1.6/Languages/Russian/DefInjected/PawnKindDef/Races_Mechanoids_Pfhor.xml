@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <Mech_PfhorFigther.label>Истребитель</Mech_PfhorFigther.label>
+    <Mech_PfhorTrooper.label>Солдат</Mech_PfhorTrooper.label>
+    <Mech_PfhorEnforcer.label>Правоприменитель</Mech_PfhorEnforcer.label>
+    <Mech_PfhorHunter.label>Охотник</Mech_PfhorHunter.label>
+    <Mech_PfhorJuggernaut.label>Джаггернаут</Mech_PfhorJuggernaut.label>
+</LanguageData>

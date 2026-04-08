@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Pfhor Figther -->
+    <Mech_PfhorFigther.label>Истребитель</Mech_PfhorFigther.label>
+    <Mech_PfhorFigther.description>Быстрый человекоподобный боевой механоид. Создан для ближнего боя, оснащён плазменным шестом с возможностью метать плазменные заряды во врагов на расстоянии.</Mech_PfhorFigther.description>
+    
+    <!-- Pfhor Trooper -->
+    <Mech_PfhorTrooper.label>Солдат</Mech_PfhorTrooper.label>
+    <Mech_PfhorTrooper.description>Человекоподобный боевой механоид, специализирующийся на мобильности, оснащён встроенным реактивным ранцем, позволяющим парить и быстро перемещаться с позиции на позицию. Создан для боя в вакууме.</Mech_PfhorTrooper.description>
+    
+    <!-- Pfhor Enforcer -->
+    <Mech_PfhorEnforcer.label>Правоприменитель</Mech_PfhorEnforcer.label>
+    <Mech_PfhorEnforcer.description>Высокие и худощавые механоиды оснащены встроенной дымовой шашкой. Созданы для дальнего боя, обычно остаются неподвижными и атакуют с расстояния. Однако из-за их худощавого телосложения они уязвимы в ближнем бою.</Mech_PfhorEnforcer.description>
+    
+    <!-- Pfhor Hunter -->
+    <Mech_PfhorHunter.label>Охотник</Mech_PfhorHunter.label>
+    <Mech_PfhorHunter.description>Тяжелобронированные боевые механоиды, способные выдерживать большинство снарядов. Созданы для ближнего боя и прорыва боевых линий. Оснащены генератором щита и щитами. Имеют на плече плазменную пушку для врагов на расстоянии.</Mech_PfhorHunter.description>
+    
+    <!-- Pfhor Juggernaut -->
+    <Mech_PfhorJuggernaut.label>Джаггернаут</Mech_PfhorJuggernaut.label>
+    <Mech_PfhorJuggernaut.description>Тяжёлые боевые механоиды, способные парить над большинством типов местности, созданы для боя в вакууме. Вооружены торпедной установкой и тяжёлым плазменным бластером, взрываются при уничтожении.</Mech_PfhorJuggernaut.description>
+    
+    <!-- Tools -->
+    <Mech_PfhorFigther.tools.0.label>Левый кулак</Mech_PfhorFigther.tools.0.label>
+    <Mech_PfhorFigther.tools.1.label>Правый кулак</Mech_PfhorFigther.tools.1.label>
+    <Mech_PfhorFigther.tools.2.label>Голова</Mech_PfhorFigther.tools.2.label>
+    
+    <Mech_PfhorHunter.tools.0.label>Левый щит</Mech_PfhorHunter.tools.0.label>
+    <Mech_PfhorHunter.tools.1.label>Правый щит</Mech_PfhorHunter.tools.1.label>
+
+     <!-- MeleeWeapon_FigtherSpear -->
+    <MeleeWeapon_FigtherSpear.label>Плазменное копьё</MeleeWeapon_FigtherSpear.label>
+    <MeleeWeapon_FigtherSpear.description>Плазменное древковое оружие. Наносит дополнительные ожоги при попадании.</MeleeWeapon_FigtherSpear.description>
+    <MeleeWeapon_FigtherSpear.tools.0.label>Древко</MeleeWeapon_FigtherSpear.tools.0.label>
+    <MeleeWeapon_FigtherSpear.tools.1.label>Наконечник</MeleeWeapon_FigtherSpear.tools.1.label>
+    
+    <!-- Gun_TrooperBlaster -->
+    <Gun_TrooperBlaster.label>Мультибластер</Gun_TrooperBlaster.label>
+    <Gun_TrooperBlaster.description>Быстрострельный механоидный бластер, имеет сниженную точность в дальнем бою. Оснащён подствольной торпедной установкой.</Gun_TrooperBlaster.description>
+    <Gun_TrooperBlaster.tools.0.label>Приклад</Gun_TrooperBlaster.tools.0.label>
+    <Gun_TrooperBlaster.tools.1.label>Ствол</Gun_TrooperBlaster.tools.1.label>
+    
+    <!-- Gun_EnforcerBlaster -->
+    <Gun_EnforcerBlaster.label>Плазменный бластер</Gun_EnforcerBlaster.label>
+    <Gun_EnforcerBlaster.description>Плазменный бластер, предназначенный для дальнего боя с короткими очередями. Имеет шанс поджечь цель.</Gun_EnforcerBlaster.description>
+    <Gun_EnforcerBlaster.tools.0.label>Приклад</Gun_EnforcerBlaster.tools.0.label>
+    <Gun_EnforcerBlaster.tools.1.label>Ствол</Gun_EnforcerBlaster.tools.1.label>
+    
+    <!-- Gun_JuggernautBlaster -->
+    <Gun_JuggernautBlaster.label>Тяжёлый плазменный бластер</Gun_JuggernautBlaster.label>
+    <Gun_JuggernautBlaster.description>Тяжёлый плазменный бластер стреляет длинными очередями плазменных зарядов. Имеет шанс поджечь цель.</Gun_JuggernautBlaster.description>
+    <Gun_JuggernautBlaster.tools.0.label>Ствол</Gun_JuggernautBlaster.tools.0.label>
+
+    <Bullet_StaffPlasmaBolt.label>Плазменный заряд</Bullet_StaffPlasmaBolt.label>
+    <Bullet_ChargeBlasterLight.label>Зарядный бластерный выстрел</Bullet_ChargeBlasterLight.label>
+    <Bullet_TrooperTorpedoProj.label>Торпеда</Bullet_TrooperTorpedoProj.label>
+    <Bullet_EnforcerBolt.label>Заряд правоприменителя</Bullet_EnforcerBolt.label>
+    <Bullet_PlasmaCaster.label>Заряд метателя</Bullet_PlasmaCaster.label>
+    <Bullet_WarpedoRocket.label>Варпедная ракета</Bullet_WarpedoRocket.label>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Drone_DefenseDrone -->
+    <Drone_DefenseDrone.label>Автоматический оборонительный дрон</Drone_DefenseDrone.label>
+    <Drone_DefenseDrone.labelPlural>Автоматические оборонительные дроны</Drone_DefenseDrone.labelPlural>
+    
+    <!-- Drone_TurretDrone -->
+    <Drone_TurretDrone.label>Турельный дрон</Drone_TurretDrone.label>
+    <Drone_TurretDrone.labelPlural>Турельные дроны</Drone_TurretDrone.labelPlural>
+</LanguageData>

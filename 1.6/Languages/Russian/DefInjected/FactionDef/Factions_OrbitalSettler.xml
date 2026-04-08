@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <OrbitalSettler.label>Орбитальный поселенец</OrbitalSettler.label>
+    <OrbitalSettler.description>Колонист-космодесантник с Деймоса, известный как Орбитальный Поселенец, является частью колонизационной инициативы под руководством Объединённого Космического Совета, который также управляет Деймосом. Это правительство стремится защитить человеческую цивилизацию на Земле, Марсе и за их пределами. Оно выполняет дипломатические и миротворческие миссии как на международном, так и на внеземном уровнях.</OrbitalSettler.description>
+    
+    <OrbitalSettler.pawnSingular>рождённый на борту</OrbitalSettler.pawnSingular>
+    <OrbitalSettler.pawnsPlural>рождённые на борту</OrbitalSettler.pawnsPlural>
+    <OrbitalSettler.leaderTitle>орбитальный президент</OrbitalSettler.leaderTitle>
+</LanguageData>

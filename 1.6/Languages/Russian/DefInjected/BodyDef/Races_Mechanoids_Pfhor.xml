@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- PfhorMechanoid -->
+    <PfhorMechanoid.label>Механоид Пфор</PfhorMechanoid.label>
+    
+    <!-- PfhorHunterMechanoid -->
+    <PfhorHunterMechanoid.label>Охотник Пфор</PfhorHunterMechanoid.label>
+    
+    <!-- PfhorEnforcerMechanoid -->
+    <PfhorEnforcerMechanoid.label>Правоприменитель Пфор</PfhorEnforcerMechanoid.label>
+    
+    <!-- PfhorJuggernautMechanoid -->
+    <PfhorJuggernautMechanoid.label>Джаггернаут Пфор</PfhorJuggernautMechanoid.label>
+    
+    <!-- Custom labels for body parts -->
+    <PfhorMechanoid.leftsightsensor>Левый сенсор зрения</PfhorMechanoid.leftsightsensor>
+    <PfhorMechanoid.centersightsensor>Центральный сенсор зрения</PfhorMechanoid.centersightsensor>
+    <PfhorMechanoid.rightsightsensor>Правый сенсор зрения</PfhorMechanoid.rightsightsensor>
+    <PfhorMechanoid.lefthearingsensor>Левый слуховой сенсор</PfhorMechanoid.lefthearingsensor>
+    <PfhorMechanoid.righthearingsensor>Правый слуховой сенсор</PfhorMechanoid.righthearingsensor>
+    <PfhorMechanoid.leftmechanicalshoulder>Левое механическое плечо</PfhorMechanoid.leftmechanicalshoulder>
+    <PfhorMechanoid.rightmechanicalshoulder>Правое механическое плечо</PfhorMechanoid.rightmechanicalshoulder>
+    <PfhorMechanoid.leftarm>Левая рука</PfhorMechanoid.leftarm>
+    <PfhorMechanoid.rightarm>Правая рука</PfhorMechanoid.rightarm>
+    <PfhorMechanoid.lefthand>Левая кисть</PfhorMechanoid.lefthand>
+    <PfhorMechanoid.righthand>Правая кисть</PfhorMechanoid.righthand>
+    <PfhorMechanoid.leftmiddlefinger>Левый средний палец</PfhorMechanoid.leftmiddlefinger>
+    <PfhorMechanoid.leftindexfinger>Левый указательный палец</PfhorMechanoid.leftindexfinger>
+    <PfhorMechanoid.leftthumb>Левый большой палец</PfhorMechanoid.leftthumb>
+    <PfhorMechanoid.rightmiddlefinger>Правый средний палец</PfhorMechanoid.rightmiddlefinger>
+    <PfhorMechanoid.rightindexfinger>Правый указательный палец</PfhorMechanoid.rightindexfinger>
+    <PfhorMechanoid.rightthumb>Правый большой палец</PfhorMechanoid.rightthumb>
+    <PfhorMechanoid.leftleg>Левая нога</PfhorMechanoid.leftleg>
+    <PfhorMechanoid.rightleg>Правая нога</PfhorMechanoid.rightleg>
+    <PfhorMechanoid.leftfoot>Левая стопа</PfhorMechanoid.leftfoot>
+    <PfhorMechanoid.rightfoot>Правая стопа</PfhorMechanoid.rightfoot>
+    
+    <!-- Hunter specific -->
+    <PfhorHunterMechanoid.leftshield>Левый щит</PfhorHunterMechanoid.leftshield>
+    <PfhorHunterMechanoid.rightshield>Правый щит</PfhorHunterMechanoid.rightshield>
+    
+    <!-- Enforcer specific -->
+    <PfhorEnforcerMechanoid.topleftsightsensor>Верхний левый сенсор зрения</PfhorEnforcerMechanoid.topleftsightsensor>
+    <PfhorEnforcerMechanoid.bottomleftsightsensor>Нижний левый сенсор зрения</PfhorEnforcerMechanoid.bottomleftsightsensor>
+    <PfhorEnforcerMechanoid.toprightsightsensor>Верхний правый сенсор зрения</PfhorEnforcerMechanoid.toprightsightsensor>
+    <PfhorEnforcerMechanoid.bottomrightsightsensor>Нижний правый сенсор зрения</PfhorEnforcerMechanoid.bottomrightsightsensor>
+    
+    <!-- Juggernaut specific -->
+    <PfhorJuggernautMechanoid.lefthoverjet>Левый подвесной двигатель</PfhorJuggernautMechanoid.lefthoverjet>
+    <PfhorJuggernautMechanoid.righthoverjet>Правый подвесной двигатель</PfhorJuggernautMechanoid.righthoverjet>
+</LanguageData>

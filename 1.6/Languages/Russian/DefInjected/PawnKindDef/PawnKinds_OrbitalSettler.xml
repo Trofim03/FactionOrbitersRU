@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- OrbitalSettler_Governer -->
+    <OrbitalSettler_Governer.label>Губернатор</OrbitalSettler_Governer.label>
+    <OrbitalSettler_Governer.labelPlural>Губернаторы</OrbitalSettler_Governer.labelPlural>
+    
+    <!-- OrbitalSettler_Citizen -->
+    <OrbitalSettler_Citizen.label>Орбитальный колонист</OrbitalSettler_Citizen.label>
+    
+    <!-- OrbitalSettler_Child -->
+    <!-- label не требуется, так как isFighter=false и не отображается -->
+    
+    <!-- OrbitalSettler_Security -->
+    <OrbitalSettler_Security.label>Орбитальная охрана</OrbitalSettler_Security.label>
+    
+    <!-- OrbitalSettler_Forces -->
+    <OrbitalSettler_Forces.label>Орбитальные силы</OrbitalSettler_Forces.label>
+    
+    <!-- OrbitalSettler_Fusion -->
+    <OrbitalSettler_Fusion.label>Орбитальные силы</OrbitalSettler_Fusion.label>
+    
+    <!-- OrbitalSettler_Heavygunner -->
+    <OrbitalSettler_Heavygunner.label>Орбитальный тяжелый стрелок</OrbitalSettler_Heavygunner.label>
+    <OrbitalSettler_Heavygunner.labelPlural>Орбитальные тяжелые стрелки</OrbitalSettler_Heavygunner.labelPlural>
+    
+    <!-- OrbitalSettler_Battleroid -->
+    <OrbitalSettler_Battleroid.label>Орбитальный боевой андроид</OrbitalSettler_Battleroid.label>
+    <OrbitalSettler_Battleroid.labelPlural>Орбитальные боевые андроиды</OrbitalSettler_Battleroid.labelPlural>
+</LanguageData>

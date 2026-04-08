@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <ArchotechBrainEnhancer.label>Архотех-кора</ArchotechBrainEnhancer.label>
+    <ArchotechBrainEnhancer.labelNoun>архотех-кора</ArchotechBrainEnhancer.labelNoun>
+    <ArchotechBrainEnhancer.description>Установленная архотех-кора. Значительно улучшает возможности мозга во всех аспектах — сознание, память, эмоции, моторику, зрение и все регуляторные процессы организма. Она может мыслить способами, выходящими за пределы человеческого понимания, решая сложнейшие головоломки или математические задачи, на которые обычному человеку потребовались бы дни или месяцы, за доли секунды. Также содержит внутренний субперсонажный ИИ, который позволяет мозгу функционировать даже при повреждениях. Её внутреннее устройство остаётся загадкой для человеческого разума.</ArchotechBrainEnhancer.description>
+        <!-- TitaniumSkeleton -->
+    <TitaniumSkeleton.label>Титановый скелет</TitaniumSkeleton.label>
+    <TitaniumSkeleton.labelNoun>титановый скелет</TitaniumSkeleton.labelNoun>
+    <TitaniumSkeleton.description>Установленный титановый скелет укрепляет наружный компактный слой кости и эндост титаном и пласталью, снижая входящий урон ценой подвижности. Он окружён решётчатой системой заживления, которая позволяет ему восстанавливаться после повреждений.</TitaniumSkeleton.description>
+    
+    <!-- CounterMeasure -->
+    <CounterMeasure.label>Контрмера</CounterMeasure.label>
+    <CounterMeasure.labelNoun>имплант-контрмера</CounterMeasure.labelNoun>
+    <CounterMeasure.description>Установленный имплант-контрмера. Постоянный мозговой имплант, прикреплённый к медиальной префронтальной коре, искусственно вызывающий симптомы, подобные травматическому саванту. Значительно улучшает манипулятивные способности носителя ценой снижения общительности. Этот имплант невозможно удалить.</CounterMeasure.description>
+</LanguageData>

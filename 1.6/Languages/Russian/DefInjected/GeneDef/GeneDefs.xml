@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Learning_Absent -->
+    <Learning_Absent.label>Отсутствие обучения</Learning_Absent.label>
+    <Learning_Absent.description>Носители этого гена не могут усваивать новые воспоминания. Они неспособны изучать новые навыки и знания.</Learning_Absent.description>
+    
+    <!-- Mood_Emotionless -->
+    <Mood_Emotionless.label>Отсутствие эмоций</Mood_Emotionless.label>
+    <Mood_Emotionless.description>Носители этого гена не испытывают ни сожалений, ни эмоций.</Mood_Emotionless.description>
+    
+    <!-- ArchiteMuscle -->
+    <ArchiteMuscle.label>Архите-мускулы</ArchiteMuscle.label>
+    <ArchiteMuscle.description>Носители этого гена обладают значительно улучшенной мышечной силой и выносливостью.</ArchiteMuscle.description>
+    
+    <!-- AbsentSocial -->
+    <AbsentSocial.label>Отсутствие социальности</AbsentSocial.label>
+    <AbsentSocial.description>Носители этого гена потеряли способность говорить и общаться.</AbsentSocial.description>
+    
+    <!-- Pain_Absent -->
+    <Pain_Absent.label>Отсутствие боли</Pain_Absent.label>
+    <Pain_Absent.labelShortAdj>безболезненный</Pain_Absent.labelShortAdj>
+    <Pain_Absent.description>Носители этого гена не чувствуют боли по сравнению с обычными людьми. Отключённая активность нейронов в центрах ноцицепции мозга делает боль несуществующей. Это может быть полезно в одних ситуациях и опасно в других.</Pain_Absent.description>
+    
+    <!-- Libido_None -->
+    <Libido_None.label>Отсутствие либидо</Libido_None.label>
+    <Libido_None.description>Носители этого гена реже занимаются любовью со своим партнёром.</Libido_None.description>
+    <Libido_None.customEffectDescriptions.0>Нет шанса на занятия любовью.</Libido_None.customEffectDescriptions.0>
+</LanguageData>

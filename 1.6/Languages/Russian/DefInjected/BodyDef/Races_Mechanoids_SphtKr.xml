@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <SphtMechanoid.label>Механоид С'пхт</SphtMechanoid.label>
+    
+    <!-- Custom labels for body parts -->
+    <SphtMechanoid.sightsensor>Сенсор зрения</SphtMechanoid.sightsensor>
+    <SphtMechanoid.lefthearingsensor>Левый слуховой сенсор</SphtMechanoid.lefthearingsensor>
+    <SphtMechanoid.righthearingsensor>Правый слуховой сенсор</SphtMechanoid.righthearingsensor>
+    <SphtMechanoid.leftmechanicalshoulder>Левое механическое плечо</SphtMechanoid.leftmechanicalshoulder>
+    <SphtMechanoid.rightmechanicalshoulder>Правое механическое плечо</SphtMechanoid.rightmechanicalshoulder>
+    <SphtMechanoid.leftarm>Левая рука</SphtMechanoid.leftarm>
+    <SphtMechanoid.toprightarm>Верхняя правая рука</SphtMechanoid.toprightarm>
+    <SphtMechanoid.bottomrightarm>Нижняя правая рука</SphtMechanoid.bottomrightarm>
+    <SphtMechanoid.leftappendage>Левый придаток</SphtMechanoid.leftappendage>
+    <SphtMechanoid.toprightappendage>Верхний правый придаток</SphtMechanoid.toprightappendage>
+    <SphtMechanoid.bottomrightappendage>Нижний правый придаток</SphtMechanoid.bottomrightappendage>
+    <SphtMechanoid.tail>Хвост</SphtMechanoid.tail>
+</LanguageData>

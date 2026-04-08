@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- InstallArchotechBrainEnhancer -->
+    <InstallArchotechBrainEnhancer.label>Установить архотех-кору</InstallArchotechBrainEnhancer.label>
+    <InstallArchotechBrainEnhancer.description>Установить архотех-кору.</InstallArchotechBrainEnhancer.description>
+    <InstallArchotechBrainEnhancer.jobString>Установка архотех-коры.</InstallArchotechBrainEnhancer.jobString>
+    
+    <!-- InstallTitaniumSkeleton -->
+    <InstallTitaniumSkeleton.label>Установить титановый скелет</InstallTitaniumSkeleton.label>
+    <InstallTitaniumSkeleton.description>Установить титановый скелет.</InstallTitaniumSkeleton.description>
+    <InstallTitaniumSkeleton.jobString>Установка титанового скелета.</InstallTitaniumSkeleton.jobString>
+    
+    <!-- InstallCounterMeasure -->
+    <InstallCounterMeasure.label>Установить контрмеру</InstallCounterMeasure.label>
+    <InstallCounterMeasure.description>Установить контрмеру.</InstallCounterMeasure.description>
+    <InstallCounterMeasure.jobString>Установка контрмеры.</InstallCounterMeasure.jobString>
+</LanguageData>
